@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "6304afe11e4888f4",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e47666d3e0f41c2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2c50d9c006a4f9e0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SMB/Hosting SMB Share For Malicious Purposes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hosting SMB Share For Malicious Purposes"
+            }
+          },
+          {
+            "id": "0bc2758ea7df2041",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SMB/Hosting SMB Share For Malicious Purposes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hosting SMB Share For Malicious Purposes"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "550fba47cf19f7a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "6a842183b47c0395",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "601615db220d8eb7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3abe25d494093613",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "dde123f510c87f2b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b4037d201ec21afc",
+    "type": "split",
+    "children": [
+      {
+        "id": "8e1b998cdfb5e4d1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9bd084e61a94abf2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "RPC/PrintNightmare RCE.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for PrintNightmare RCE"
+            }
+          },
+          {
+            "id": "a043721c2cfbf7ce",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "RPC/PrintNightmare RCE.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from PrintNightmare RCE"
+            }
+          },
+          {
+            "id": "61e487b80ebca908",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "8b79a640af8f1477",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "006a3d5f19f1a986",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "RPC/PrintNightmare RCE.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of PrintNightmare RCE"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0bc2758ea7df2041",
+  "lastOpenFiles": [
+    "RPC/PrintNightmare RCE.md",
+    "SMB/Hosting SMB Share For Malicious Purposes.md",
+    "SMB/EternalBlue.md",
+    "SMB/NetAPI MS08-067.md",
+    "RPC.md",
+    "RPC",
+    "SMB",
+    "SQL Server",
+    "SMB.md",
+    "SQL Server.md"
+  ]
+}
