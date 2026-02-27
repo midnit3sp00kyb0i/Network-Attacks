@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pivoting/Tunneling/SSH/SSH tunneling Dynamically With SOCKS4.md",
+                "file": "Network Services/DNS/MITM/Domain & Subdomain Takeover.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SSH tunneling Dynamically With SOCKS4"
+              "title": "Domain & Subdomain Takeover"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Scanning/ICMP Sweeps.md",
+                "file": "Network Services/FTP/Authentication/Anonymous Authentication.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ICMP Sweeps"
+              "title": "Anonymous Authentication"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -198,16 +197,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "53401af9494fb0c3",
+  "active": "65e81de58ae14951",
   "lastOpenFiles": [
+    "Network Services/FTP/Authentication/Anonymous Authentication.md",
+    "Network Services/NFS/Fingerprinting.md",
+    "Network Services/FTP/Fingerprinting.md",
     "Pivoting/Tunneling/SSH/SSH tunneling Dynamically With SOCKS4.md",
+    "Scanning/ICMP Sweeps.md",
+    "Network Services/NFS/Enumeration",
+    "Network Services/NFS/Authentication",
+    "Misc",
+    "Network Services/NFS",
     "Pivoting/Tunneling/SSH/Sshuttle.md",
     "Pivoting/Tunneling/SSH/SSH Remote Forwarding.md",
-    "Scanning/ICMP Sweeps.md",
     "Pivoting/Tunneling/SOCKS/Rpivot.md",
     "Scanning",
     "Pivoting/Tunneling/SOCKS",
-    "img/reverse_shell_9.png",
+    "Misc/img/reverse_shell_9.png",
     "Pivoting/Tunneling/SSH/SSH Reverse Connection Tunneling.md",
     "Pivoting/Tunneling/SSH/SSH Local Port Forwarding.md",
     "Pivoting/Internet Traffic Obsufcation.md",
@@ -218,15 +224,11 @@
     "Pivoting/Tunneling/Meterpreter/Meterpreter SOCKS Tunneling.md",
     "Pivoting/Tunneling/Meterpreter",
     "Pivoting/Tunneling/SSH",
-    "img/SSH Local Portforwarding.png",
+    "Misc/img/SSH Local Portforwarding.png",
     "Pivoting/Proxying",
     "Pivoting/Port Forwarding/Untitled.md",
     "img/SSH Portforwarding.drawio(2).png",
-    "img",
-    "New folder",
     "Pivoting/img/SSH Portforwarding.drawio.png",
-    "Pivoting/img",
-    "Pivoting/New folder",
     "Network Services/POP3/Authentication/Password Spray.md",
     "Network Services/MySQL/Execution/SELECT INTO OUTFILE Command Execution.md",
     "Network Services/MySQL/Extraction/SELECT LOAD_FILE Local File Read.md",
@@ -236,9 +238,6 @@
     "Network Services/SMTP/Enumeration/VRFY User Enumeration.md",
     "Network Services/SMTP/Enumeration/RCPT User Enumeration.md",
     "Network Services/SMTP/Enumeration/EXPN User Enumeration.md",
-    "Network Services/SMTP/Enumeration/Distribution List User Enumeration.md",
-    "Network Services/SMTP/Execution/OpenSMTPD CVE-2020-7247.md",
-    "Network Services/POP3/Enumeration/User Enumeration.md",
-    "Network Services/SMTP/MITM/SMTP Open Relay.md"
+    "Network Services/SMTP/Enumeration/Distribution List User Enumeration.md"
   ]
 }

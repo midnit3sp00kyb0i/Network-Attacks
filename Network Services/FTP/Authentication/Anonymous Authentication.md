@@ -1,8 +1,3 @@
-# Fingerprinting
-```shell-session
-sudo nmap -sC -sV -p 21 192.168.2.142 
-```
-# Misconfgurations
 ## Anonymous Authentication
 ```shell-session
 ftp 192.168.2.142    
